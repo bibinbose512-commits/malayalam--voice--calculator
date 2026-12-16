@@ -1,0 +1,8 @@
+{
+  "appId": "com.malayalam.voicecalculator",
+  "appName": "Malayalam Voice Calculator",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

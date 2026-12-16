@@ -1,0 +1,9 @@
+{
+  "name": "മലയാളം വോയിസ് കാൽക്കുലേറ്റർ",
+  "short_name": "ML കാൽക്കുലേറ്റർ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}
